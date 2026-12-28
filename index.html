@@ -134,6 +134,13 @@
 .fold-selection strong{display:block;font-size:14px;color:#edf3fb}.fold-selection span{display:block;color:#becbe0;font-size:12px;margin-top:3px}
 .fold-selection .fold-selection-label{color:#f1cb76;font-size:11px;font-weight:700;white-space:nowrap}
 @media(max-width:560px){.paper-fold-track .paper-grid{gap:2px}.paper-fold-track{padding-bottom:26px}.paper-crease::before{bottom:21px;border-left-width:1.5px}.crease-handle{height:21px;line-height:19px;font-size:11px;width:21px}.fold-selection{padding:9px 8px}.fold-selection strong{font-size:12px}.fold-selection span{font-size:11px}.fold-selection .fold-selection-label{display:none}}
+
+/* RECORD 017: preserve each tile's actual colour during hover and preview. */
+.q6grid button.cell:hover:not(:disabled){background:var(--white);border-color:#75849a}
+.q6grid button.cell.dark:hover:not(:disabled){background:var(--black);border-color:#66778c}
+.q6grid button.cell.preview{background:var(--white)!important;color:#212a37;box-shadow:inset 0 0 0 2px #f4b36f}
+.q6grid button.cell.preview.dark{background:var(--black)!important;color:#f2f3f6}
+.q6grid button.cell.pick:hover:not(:disabled){border-color:#cf7580}
 </style>
 </head>
 <body><div class="app-shell"><header class="topbar"><a class="brand" href="?"><span class="mark" aria-hidden="true">D</span><div class="brand-name">DIARY <i>LAB</i></div></a><a class="head-link" id="return-gate" href="?" hidden>코드 입력으로</a></header><main id="app"></main><footer class="footer">DIARY LAB · 일기 퍼즐 실습실</footer></div>
